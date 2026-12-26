@@ -1,0 +1,101 @@
+{
+  "problem": "PC-005040",
+  "codata_2022_exact_si": {
+    "k_B_J_per_K": "1.380649e-23",
+    "h_J_s": "6.62607015e-34",
+    "N_A_per_mol": "6.02214076e23",
+    "kcal_to_J": "4184",
+    "hartree_to_kcal_per_mol_note": "CODATA 2022 Eh = 4.3597447222060e-18 J -> 627.5094740631 kcal/mol",
+    "hartree_to_kcal_per_mol": "627.5094740631"
+  },
+  "sources": [
+    {
+      "id": "Reiher2017",
+      "title": "Elucidating Reaction Mechanisms on Quantum Computers",
+      "authors": "Markus Reiher, Nathan Wiebe, Krysta M. Svore, Dave Wecker, Matthias Troyer",
+      "venue": "PNAS 114, 7555-7560 (2017)",
+      "arxiv": "1605.03590v2",
+      "url": "https://arxiv.org/abs/1605.03590",
+      "inspected": "v2 LaTeX source (nitrogenase.tex)",
+      "key_facts": {
+        "structure_1_active_space": "54 electrons in 54 spatial orbitals (108 spin orbitals)",
+        "structure_2_active_space": "65 electrons in 57 spatial orbitals (S=1/2, charge 0)",
+        "role": "posed"
+      }
+    },
+    {
+      "id": "Zhai2026",
+      "title": "Classical computational simulation of the FeMo-cofactor model to chemical accuracy and its implications",
+      "authors": "Huanchen Zhai, Chenghan Li, Xing Zhang, Zhendong Li, Seunghoon Lee, Garnet Kin-Lic Chan",
+      "venue": "Science Advances (2026)",
+      "arxiv": "2601.04621v2",
+      "url": "https://arxiv.org/abs/2601.04621",
+      "inspected": "v2 LaTeX source (main.tex)",
+      "key_facts": {
+        "llduc_model": "(113e, 76o) resting-state E0 active space",
+        "bs_spin_isomers_total": 35,
+        "bs_isomer_families": 10,
+        "fe_ii_fe_iii_assignments_per_isomer": 18,
+        "d_orbitals_per_fe_ii": 5,
+        "fe_ii_count": 3,
+        "localized_initial_uhf_configs": 78750,
+        "llduc_consensus_E0_Ha": "-22140.4106",
+        "llduc_consensus_unc_Ha": "0.0005",
+        "llduc_consensus_unc_kcal_per_mol_reported": "0.31",
+        "llduc_conservative_range_Ha": ["-22140.4071", "-22140.4111"],
+        "llduc_conservative_E0_Ha": "-22140.4091",
+        "llduc_conservative_unc_Ha": "0.0020",
+        "llduc_conservative_unc_kcal_per_mol_reported": "1.25",
+        "bs7c_E0_Ha": "-22140.4089",
+        "bs7c_unc_Ha": "0.0021",
+        "bs7c_unc_kcal_per_mol_reported": "1.29",
+        "udmrg_D18000_above_E0_kcal_per_mol_reported": "8.76",
+        "uccsdtq_largest_subspace_Ha": "-22140.4043",
+        "uccsdtq_extrapolated_Ha": "-22140.4071",
+        "ucc_post_Q_increment_Ha": "-0.0040",
+        "ucc_predicted_exact_Ha": "-22140.4111",
+        "large_active_space": "(404o, 277e)",
+        "large_space_uccsd_gap_kcal_per_mol_reported": "1.6",
+        "uccsd_ordering_uncertainty_kcal_per_mol_reported": "5",
+        "post_q_table_bs7c_bs8e_bs8f_estimated_exact_Ha": {
+          "BS7-C (BS7-235)": "-22140.410812",
+          "BS8-E (BS8-237)": "-22140.411097",
+          "BS8-F (BS8-236)": "-22140.409875"
+        },
+        "bs_orbit_sizes_tab_sm_bs_naming": {
+          "BS1": 1, "BS2": 1, "BS3": 3, "BS4": 3, "BS5": 6,
+          "BS6": 3, "BS7": 3, "BS8": 6, "BS9": 3, "BS10": 6
+        },
+        "symmetry_group_note": "Main text writes '3-fold symmetry through the Fe1-Mo axis' (C3), which yields 13 orbits; the 10 BS1-BS10 families in Table tab:sm-bs-naming are the orbits of C3v (|C3v|=6, adding three mirror planes containing (1,4,5), (1,2,6), (1,3,7)).",
+        "role": "restated as open"
+      }
+    },
+    {
+      "id": "Dance2026",
+      "title": "A Proposed Complete-Cycle Mechanism for Conversion of N2 to NH3 by Mo-Nitrogenase",
+      "authors": "Ian Dance",
+      "venue": "ChemBioChem 27, e70429 (2026)",
+      "doi": "10.1002/cbic.70429",
+      "pmcid": "PMC13398036",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13398036/",
+      "xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13398036/fullTextXML",
+      "inspected": "fullTextXML",
+      "key_facts": {
+        "stoichiometry": "N2 + 8H+ + 8e- -> 2NH3 + H2",
+        "n_intermediates": 40,
+        "n_steps": 31,
+        "model_atoms": "483+",
+        "functional_code": "PBE / DMol3 double numerical plus polarization (9 au cutoff)",
+        "exp_nh3_rate_per_s": "1",
+        "reported_eyring_barrier_kcal_per_mol": "18",
+        "n2_capture_barrier_range_kcal_per_mol": [26, 29],
+        "nn_breaking_barrier_range_kcal_per_mol": [32, 36],
+        "entropy_n2_assoc_TDeltaS_kcal_per_mol": [-4, -6],
+        "entropy_nh3_dissoc_TDeltaS_kcal_per_mol": "2.4",
+        "h_tunneling_est_below_barrier_kcal_per_mol": "4",
+        "h_tunneling_step": "Fe2-brNH2-Fe6H -> Fe6NH3 (6Hx to NH2)",
+        "role": "restated as open"
+      }
+    }
+  ]
+}

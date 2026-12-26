@@ -1,0 +1,23 @@
+{
+  "problem": "PC-005040",
+  "sha256": {
+    "README.md": "df017061f5f239043ffd4ee6f5d2de2d67bfcbaf4db73b5c4b9e218bef721583",
+    "archive/README.md": "d26a563dbd3da6a85b259a84f8fd404ecb245a92b95896712c7fc36caab23d9f",
+    "archive/problem.json": "757c2b691e862b1e0716c3c72fa1a2c4deea7257cb52a9bd9b6278d3697db93f",
+    "archive/results_0.json.gz": "b82f144a97669002b7857c0b45b68c333055997bbe3dc41df32f4b68691f0800",
+    "archive/results_1.json.gz": "65787ffcc91858243ad3e851e7a8d520d5d799e095193e2bb51a2a0f1a9dd99d",
+    "archive/results_2.json.gz": "8ac48f424e3083b8aa418b6cf39eada1f1a5d6b9047fb5b5fdb009ec0cc63ac6",
+    "archive/results_3.json.gz": "7c590d0cc135f39aa17b01ab647c5af2af00f602058496046bc5409a79eef66e",
+    "archive/solve.cpp": "059b92c3cdaa6465623b67bfed24584904d4596bf100655a4c3df60920f0c1bc",
+    "data/archive_manifest.json": "868de88b971f6a58b0d5c528906b95e7be6c3cb0fd0f414a313c80d62bdf42f5",
+    "data/fixed_summary.json": "7b167c2b25d95a14cf349cc340c56c365cfe1aaa39fda645d3d91a5d888785c0",
+    "data/literature_params.json": "5de131ce8a44fe133b021d40bafd399b4d52147d8c6afa60de77fa5e65943b9a",
+    "data/solve_fixed.cpp.gz": "629928eac7f7c63ca5553da1a6c1a7c00f7eb44233ab018039f991ceedab068e",
+    "log.md": "3d79e7f0ed640db526343d3c41b3e00be5c45d95ed5f3eaaeafdc9444b8637f7",
+    "proof.md": "4f1f81e29869d49212fce111b8065e7b0eb49016a8ac9ab1da99d37f28bc49d1",
+    "summary.json": "a8aa27ffb3835cdf19e468b2d7264d93572f84e03c1d5a4d48dcc803be7a639f",
+    "trace/events.jsonl": "ad7ca326da0689dc8f9fb5f5e3a63790b12eb708bf799f14fff7eb97f99cf58c",
+    "verify.py": "6982dbf8d21d2edfbb75d2a4a9ac67c827b07212d702d840d4ae3b5255a8f3c8",
+    "verify.sh": "0544e658627c0f0bff3b50e87f7913d27056a1a421419188522393dc9ebae0a5"
+  }
+}

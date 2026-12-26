@@ -1,0 +1,46 @@
+{
+  "files": {
+    "archive/README.md": {
+      "bytes": 1034,
+      "sha256": "d26a563dbd3da6a85b259a84f8fd404ecb245a92b95896712c7fc36caab23d9f"
+    },
+    "archive/problem.json": {
+      "bytes": 3559,
+      "sha256": "757c2b691e862b1e0716c3c72fa1a2c4deea7257cb52a9bd9b6278d3697db93f"
+    },
+    "archive/results_0.json.gz": {
+      "gz_bytes": 218800,
+      "gz_sha256": "b82f144a97669002b7857c0b45b68c333055997bbe3dc41df32f4b68691f0800",
+      "raw_bytes": 562819,
+      "raw_filename": "results_0.json",
+      "raw_sha256": "50f76693ced1cefe8cda78d487869ba3670270fb86da749828be5490e644cacf"
+    },
+    "archive/results_1.json.gz": {
+      "gz_bytes": 225265,
+      "gz_sha256": "65787ffcc91858243ad3e851e7a8d520d5d799e095193e2bb51a2a0f1a9dd99d",
+      "raw_bytes": 553810,
+      "raw_filename": "results_1.json",
+      "raw_sha256": "ccf8667840f7d1e1fc1f15b3661226a6bbba03540eb42e397245a3df6cb38675"
+    },
+    "archive/results_2.json.gz": {
+      "gz_bytes": 230821,
+      "gz_sha256": "8ac48f424e3083b8aa418b6cf39eada1f1a5d6b9047fb5b5fdb009ec0cc63ac6",
+      "raw_bytes": 573646,
+      "raw_filename": "results_2.json",
+      "raw_sha256": "658cc031480f8ac6a3948c5d3008db37f23550d25a98b77fc4262a2660b83cd7"
+    },
+    "archive/results_3.json.gz": {
+      "gz_bytes": 232069,
+      "gz_sha256": "7c590d0cc135f39aa17b01ab647c5af2af00f602058496046bc5409a79eef66e",
+      "raw_bytes": 558528,
+      "raw_filename": "results_3.json",
+      "raw_sha256": "8d50dcbfc48a938c9c97799261e9f8082356b68d465f5533d6669c5635ee524a"
+    },
+    "archive/solve.cpp": {
+      "bytes": 2068,
+      "sha256": "059b92c3cdaa6465623b67bfed24584904d4596bf100655a4c3df60920f0c1bc"
+    }
+  },
+  "note": "Original run.sbatch and Slurm stdout/stderr logs are omitted to avoid publishing cluster account/path metadata; all 4 data shards are lossless gzip -9 -n archives verified against raw SHA-256.",
+  "problem": "PC-005040"
+}

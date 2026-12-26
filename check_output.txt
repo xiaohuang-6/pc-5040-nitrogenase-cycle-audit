@@ -1,0 +1,11 @@
+PC-5040 VERIFICATION: PASS
+ARCHIVE_INTEGRITY: OK (4/4 shards, 32768 rows)
+HIGHAM_BOUND: OK (max |T-R|/T = 5.722390e-16 <= 1.554312e-15, exact_zero_E = 16516/32768)
+THM1_SCGF_NEWTON_S8: PASS (roots=8/8, S8_max_min_exact=True, class=5040)
+THM2_ENVELOPE_LOGNORM: PASS (lo_viols=0, hi_viols=0, witness_res=0.000e+00, a2_RSE_8192=11.644366)
+THM3_LT_EYRING: PASS (R=322/143, perm120=120/120, dG_1s_298K=17.4532, supp36=3.935e+13)
+THM4_KS_UNCERTAINTY: PASS (ks_err=1.228e-78, exp2bd=29.2422, bias_1kcal=4.1551)
+THM5_C3V_HEISENBERG: PASS (C3=13, C3v=10, configs=78750, dimer_gap=2J)
+FIXED_REPLAY: PASS (ABCDF=4/4, diff_E=4494, neumaier_err=1.110e-16, inv_rel=1.109e-16, draws=10780672, conv2M_viols=0)
+MANIFEST_SHA256: PASS (18/18)
+SUMMARY_JSON={"archived_env_hi_viols": 0, "archived_env_lo_viols": 0, "archived_gt_half_r_count": 3517, "archived_max_E_over_T": "5.722390e-16", "archived_max_inv_rel": "5.396428e-11", "archived_min_V_over_varpop": 9.149383, "archived_rows": 32768, "archived_zero_E_count": 16516, "c3_orbits": 13, "c3v_orbits": 10, "claim_type": "partial_result", "conv_2M_env_viols": 0, "conv_2M_rel_err_mean_V_a2": -0.050448, "conv_2M_top1_V_share_a2": 0.037423, "cyclic_equivalence_class_n8": 5040, "dance_suppression_36_vs_1s": "3.935e+13", "eyring_dG_1s_298K_kcal": 17.4532, "fixed_max_inv_rel": "1.109e-16", "fixed_max_neumaier_err_rel": "1.110e-16", "fixed_total_draws": 10780672, "higham_2gamma7": "1.554312e-15", "ks_vs_linear_rel_err_80dps": "1.228e-78", "localized_uhf_configs": 78750, "lt_perm_invariance_120": "120/120", "manifest_files_verified": 18, "orig_replay_cols_ABCDF_exact": "4/4", "orig_replay_diff_E_rows": 4494, "problem": "PC-005040", "tamper_tests_rejected": "14/14", "thm2_witness_max_res_80dps": "0.000e+00"}

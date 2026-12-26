@@ -1,0 +1,5 @@
+{"ts":"2026-12-25T23:33:53Z","event":"start","problem":"PC-005040","note":"Verified 0 existing xiaohuang-6 solution issues for PC-5040/PC-005040."}
+{"ts":"2026-12-25T23:34:30Z","event":"sources_fetched","sources":["arXiv:1605.03590v2","arXiv:2601.04621v2","PMC13398036"],"note":"Opened LaTeX sources of both arXiv preprints and EuropePMC fullTextXML directly."}
+{"ts":"2026-12-25T23:37:00Z","event":"archive_bundled","shards":4,"rows":32768,"gz_total_bytes":913616,"note":"Lossless gzip -9 -n archive with SHA-256 verification; run.sbatch and Slurm logs omitted."}
+{"ts":"2026-12-25T23:40:00Z","event":"theorem_dry_run","result":"pass_after_refinement","note":"Refined Thm 3 degeneracy count from 120 to 20 distinct J_N2 values (6-fold symmetry in k5,k6,k7); Thm 1,2,4,5 passed 80-dps/exact-Fraction checks."}
+{"ts":"2026-12-26T01:35:29Z","event":"slurm_cpu_audit","compiler":"g++ 14.3.0 -O3 -std=c++17 -fopenmp","threads":32,"orig_replay_ABCDF_exact":"4/4","orig_replay_diff_E_rows":4494,"fixed_total_draws":10780672,"env_viols":0,"cli_negative_rejected":"4/4"}
